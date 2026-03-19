@@ -1,0 +1,134 @@
+{
+  "meta": {
+    "description": "Floor plan reference dataset extracted from architectural drawings for ML training",
+    "source": "Reference floor plan images",
+    "units": "feet"
+  },
+  "overall_dimensions": [
+    { "width": 30, "depth": 26, "bhk": 3, "style": "compact" },
+    { "width": 30, "depth": 26, "bhk": 3, "style": "open_concept" },
+    { "width": 38, "depth": 38, "bhk": 3, "style": "square" },
+    { "width": 38, "depth": 32, "bhk": 4, "style": "spacious" },
+    { "width": 45, "depth": 33, "bhk": 4, "style": "spacious" },
+    { "width": 30, "depth": 30, "bhk": 2, "style": "compact" },
+    { "width": 35, "depth": 30, "bhk": 2, "style": "standard" },
+    { "width": 42, "depth": 30, "bhk": 3, "style": "open_concept" },
+    { "width": 48, "depth": 30, "bhk": 3, "style": "standard" },
+    { "width": 22, "depth": 34, "bhk": 2, "style": "compact" },
+    { "width": 28, "depth": 30, "bhk": 2, "style": "compact" },
+    { "width": 36, "depth": 30, "bhk": 3, "style": "standard" },
+    { "width": 50, "depth": 30, "bhk": 4, "style": "open_concept" },
+    { "width": 58, "depth": 30, "bhk": 4, "style": "spacious" },
+    { "width": 25, "depth": 30, "bhk": 2, "style": "compact" },
+    { "width": 34, "depth": 30, "bhk": 2, "style": "standard" },
+    { "width": 46, "depth": 30, "bhk": 4, "style": "spacious" },
+    { "width": 55, "depth": 30, "bhk": 4, "style": "spacious" }
+  ],
+  "room_dimensions": {
+    "Master Bedroom": [
+      { "w": 14, "d": 13 },
+      { "w": 12, "d": 12 },
+      { "w": 12, "d": 11 },
+      { "w": 12, "d": 10 },
+      { "w": 11, "d": 11 },
+      { "w": 10, "d": 10 }
+    ],
+    "Bedroom 2": [
+      { "w": 11, "d": 11 },
+      { "w": 11, "d": 12 },
+      { "w": 10, "d": 11 },
+      { "w": 10, "d": 10 },
+      { "w": 10, "d": 9 },
+      { "w": 9, "d": 11 }
+    ],
+    "Bedroom 3": [
+      { "w": 11, "d": 12 },
+      { "w": 10, "d": 12 },
+      { "w": 10, "d": 10 },
+      { "w": 9, "d": 10 },
+      { "w": 9, "d": 9 },
+      { "w": 9, "d": 8 }
+    ],
+    "Living Room": [
+      { "w": 18, "d": 16 },
+      { "w": 16, "d": 16 },
+      { "w": 16, "d": 15 },
+      { "w": 16, "d": 14 },
+      { "w": 15, "d": 14 },
+      { "w": 15, "d": 13 },
+      { "w": 14, "d": 13 },
+      { "w": 14, "d": 12 },
+      { "w": 12, "d": 12 },
+      { "w": 12, "d": 13 }
+    ],
+    "Kitchen": [
+      { "w": 12, "d": 10 },
+      { "w": 11, "d": 10 },
+      { "w": 10, "d": 11 },
+      { "w": 9, "d": 10 },
+      { "w": 9, "d": 8 },
+      { "w": 8, "d": 9 },
+      { "w": 8, "d": 8 },
+      { "w": 6, "d": 18 }
+    ],
+    "Dining": [
+      { "w": 10, "d": 10 },
+      { "w": 10, "d": 12 },
+      { "w": 8, "d": 12 },
+      { "w": 8, "d": 8 },
+      { "w": 8, "d": 10 }
+    ],
+    "Toilet 1": [
+      { "w": 8, "d": 6 },
+      { "w": 7, "d": 5 },
+      { "w": 6, "d": 8 },
+      { "w": 6, "d": 7 },
+      { "w": 6, "d": 5 }
+    ],
+    "Toilet 2": [
+      { "w": 6, "d": 8 },
+      { "w": 6, "d": 5 }
+    ],
+    "Pooja": [
+      { "w": 6, "d": 6 },
+      { "w": 5, "d": 5 }
+    ],
+    "Stairs": [
+      { "w": 4, "d": 8 },
+      { "w": 5, "d": 6 }
+    ],
+    "Utility": [
+      { "w": 6, "d": 6 },
+      { "w": 6, "d": 8 }
+    ],
+    "Passage": [
+      { "w": 4, "d": 6 },
+      { "w": 3, "d": 8 }
+    ],
+    "Corridor": [
+      { "w": 4, "d": 10 },
+      { "w": 3, "d": 12 }
+    ],
+    "Storage": [
+      { "w": 4, "d": 4 },
+      { "w": 5, "d": 4 }
+    ]
+  },
+  "layout_patterns": [
+    {
+      "name": "open_living_dining_kitchen",
+      "rooms": ["OPEN LIVING / DINING / KITCHEN"],
+      "common_sizes": [{ "w": 18, "d": 14 }, { "w": 16, "d": 14 }, { "w": 15, "d": 13 }]
+    },
+    {
+      "name": "central_hub",
+      "description": "Central living area with bedrooms and bath arranged around it",
+      "rooms": ["Living Room", "Dining", "Kitchen"]
+    },
+    {
+      "name": "bedroom_ensuite",
+      "description": "Master with private bath, other bedrooms with shared/private baths",
+      "rooms": ["Master Bedroom", "Bedroom 2", "Bedroom 3", "Toilet 1", "Toilet 2"]
+    }
+  ]
+}
